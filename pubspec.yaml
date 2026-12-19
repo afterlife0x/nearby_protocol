@@ -1,0 +1,10 @@
+name: nearby_protocol
+description: Transport-independent pairing and ordered encrypted messaging for Dart.
+version: 0.1.0-dev.1
+repository: https://github.com/afterlife0x/nearby_protocol
+publish_to: none
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  crypto: ^3.0.2
+  cryptography: ^2.5.0

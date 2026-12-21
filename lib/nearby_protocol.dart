@@ -49,10 +49,10 @@ const nearbyMaxMessage = 6144;
 /// Includes the encrypted readiness message. Pair again before exhaustion.
 const nearbyMaxFramesPerDirection = 0x100000000;
 const _version = 1;
-const _commitDomain = "cake-nearby/1/commit";
-const _transcriptDomain = "cake-nearby/1/transcript";
-const _codeDomain = "cake-nearby/1/code";
-const _keysInfo = "cake-nearby/1/keys";
+const _commitDomain = "nearby-protocol/1/commit";
+const _transcriptDomain = "nearby-protocol/1/transcript";
+const _codeDomain = "nearby-protocol/1/code";
+const _keysInfo = "nearby-protocol/1/keys";
 
 /// JSON messages over a [NearbyChannel], with a single failure state.
 class _Wire {
@@ -251,7 +251,7 @@ List<int> nearbyCode(List<int> transcript) {
 /// single guess at the 30-bit code. The users compare the code; only then is
 /// a [NearbyVerifiedChannel] returned. Both directions use separate AES-256-GCM
 /// keys derived with HKDF from the shared secret and the transcript, which
-/// also binds the [purpose] (for example `cake.guardian.custody/1`).
+/// also binds the [purpose] (for example `com.example.custody/1`).
 class NearbyPairing {
   NearbyPairing._();
 

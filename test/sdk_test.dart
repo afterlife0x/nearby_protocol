@@ -4,7 +4,9 @@ import 'dart:typed_data';
 import 'package:nearby_protocol/nearby_protocol.dart';
 
 import '../example/exchange.dart' as demo;
+import 'large_message_contract.dart';
 import 'lifecycle_contract.dart';
+import 'proximity_contract.dart';
 
 final class Stalled implements NearbyChannel {
   final input = StreamController<Uint8List>();
@@ -17,6 +19,8 @@ final class Stalled implements NearbyChannel {
 
 Future<void> main() async {
   await lifecycleContract();
+  await largeMessageContract();
+  await proximityContract();
   await demo.exchange(beforeSend: (sender) async {
     for (final invalid in <Map<String, Object?>>[
       {'t': 'data', 'payload': 'x' * 5000},

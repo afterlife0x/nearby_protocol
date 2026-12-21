@@ -8,7 +8,7 @@ Run `python3 tool/verify.py` from the repository root. Add `--offline` for a pop
 
 ## Review checklist
 
-* Keep the public API independent of Cake Wallet and Cupcake.
+* Keep the public API independent of any specific application or reference integration.
 * Document each change to stored data or protocol messages. Keep existing fixtures readable or include a versioned migration and rollback plan.
 * Explain new dependencies and update lockfiles in the same patch. Check the licenses of redistributed code.
 * Include platform and tool versions in your test report. Omit local paths, account identifiers and signing information.
